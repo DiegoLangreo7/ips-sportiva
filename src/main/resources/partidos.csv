@@ -1,0 +1,16 @@
+nombre_equipo_visitante,id_equipo_local,hora_inicio,hora_fin,fecha,es_importante
+Atlético de Madrid,1,14:00,16:00,2024-12-30,1
+Real Madrid,2,15:00,17:00,2024-12-01,1
+Valencia CF,3,16:00,18:00,2024-12-20,0
+Athletic Bilbao,4,14:00,16:00,2024-12-05,0
+Rayo Vallecano,5,12:00,14:00,2024-12-09,0
+Villarreal CF,6,19:00,21:00,2024-12-14,0
+Alavés,7,19:00,21:00,2024-12-26,0
+Espanyol,8,15:00,17:00,2024-12-17,1
+Levante,9,12:00,14:00,2024-12-05,1
+Granada CF,10,19:00,21:00,2024-12-06,1
+Osasuna,11,13:00,15:00,2024-12-07,1
+Getafe,12,19:00,21:00,2024-12-27,0
+Mallorca,13,14:00,16:00,2024-12-08,1
+FC Barcelona,14,13:00,15:00,2024-12-04,1
+Real Betis,15,20:00,22:00,2024-12-12,1

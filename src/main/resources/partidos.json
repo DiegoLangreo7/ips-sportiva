@@ -1,0 +1,122 @@
+[
+    {
+        "nombre_equipo_visitante": "Atlético de Madrid",
+        "id_equipo_local": 1,
+        "hora_inicio": "14:00",
+        "hora_fin": "16:00",
+        "fecha": "2024-11-30",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Real Madrid",
+        "id_equipo_local": 2,
+        "hora_inicio": "15:00",
+        "hora_fin": "17:00",
+        "fecha": "2024-12-05",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Valencia CF",
+        "id_equipo_local": 3,
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "fecha": "2024-10-20",
+        "es_importante": 0
+    },
+    {
+        "nombre_equipo_visitante": "Athletic Bilbao",
+        "id_equipo_local": 4,
+        "hora_inicio": "14:00",
+        "hora_fin": "16:00",
+        "fecha": "2024-12-05",
+        "es_importante": 0
+    },
+    {
+        "nombre_equipo_visitante": "Rayo Vallecano",
+        "id_equipo_local": 5,
+        "hora_inicio": "12:00",
+        "hora_fin": "14:00",
+        "fecha": "2024-12-09",
+        "es_importante": 0
+    },
+    {
+        "nombre_equipo_visitante": "Villarreal CF",
+        "id_equipo_local": 6,
+        "hora_inicio": "19:00",
+        "hora_fin": "21:00",
+        "fecha": "2024-11-14",
+        "es_importante": 0
+    },
+    {
+        "nombre_equipo_visitante": "Alavés",
+        "id_equipo_local": 7,
+        "hora_inicio": "19:00",
+        "hora_fin": "21:00",
+        "fecha": "2024-11-26",
+        "es_importante": 0
+    },
+    {
+        "nombre_equipo_visitante": "Espanyol",
+        "id_equipo_local": 8,
+        "hora_inicio": "15:00",
+        "hora_fin": "17:00",
+        "fecha": "2024-11-17",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Levante",
+        "id_equipo_local": 9,
+        "hora_inicio": "12:00",
+        "hora_fin": "14:00",
+        "fecha": "2024-11-05",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Granada CF",
+        "id_equipo_local": 10,
+        "hora_inicio": "19:00",
+        "hora_fin": "21:00",
+        "fecha": "2024-12-06",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Osasuna",
+        "id_equipo_local": 11,
+        "hora_inicio": "13:00",
+        "hora_fin": "15:00",
+        "fecha": "2024-11-07",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Getafe",
+        "id_equipo_local": 12,
+        "hora_inicio": "19:00",
+        "hora_fin": "21:00",
+        "fecha": "2024-10-27",
+        "es_importante": 0
+    },
+    {
+        "nombre_equipo_visitante": "Mallorca",
+        "id_equipo_local": 13,
+        "hora_inicio": "14:00",
+        "hora_fin": "16:00",
+        "fecha": "2024-12-07",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "FC Barcelona",
+        "id_equipo_local": 14,
+        "hora_inicio": "13:00",
+        "hora_fin": "15:00",
+        "fecha": "2024-12-04",
+        "es_importante": 1
+    },
+    {
+        "nombre_equipo_visitante": "Real Betis",
+        "id_equipo_local": 15,
+        "hora_inicio": "20:00",
+        "hora_fin": "22:00",
+        "fecha": "2024-11-12",
+        "es_importante": 1
+    }
+]
